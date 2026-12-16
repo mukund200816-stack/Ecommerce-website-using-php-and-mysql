@@ -1,0 +1,12 @@
+body{background:#fff;color:#212529}
+.top-nav{background:#00b4f0}
+.top-nav .nav-link,.top-nav .navbar-brand{color:#1d4f6e!important}
+.sub-nav{background:#6c757d;padding:.2rem 1rem}
+.sub-nav .nav-link{color:#e9ecef!important}
+.p-img{height:200px;object-fit:contain;padding:10px}
+.side-list{background:#6c757d;text-align:center}
+.side-list .nav-link{color:#fff!important;padding:.5rem}
+.side-head{background:#00b4f0;padding:.5rem}
+.side-head h4{color:#fff;margin:0}
+.footer{background:#00b4f0;color:#1d4f6e}
+.btn-info{background:#00b4f0;border-color:#00b4f0;color:#fff}
