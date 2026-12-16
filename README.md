@@ -1,4 +1,3 @@
-# Ecommerce-website-using-php-and-mysql
 # E-Commerce Website using PHP & MySQL
 
 ## Project Overview
