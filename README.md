@@ -30,8 +30,6 @@ This project is a dynamic E-Commerce Website developed using PHP and MySQL. It p
 7. Configure the database connection.
 8. Open the project in your browser:
 
-`http://localhost/ecommerce-website-php-mysql/`
-
 ## Project Purpose
 Developed as part of a Full Stack Development Internship to gain practical experience in PHP backend development, MySQL database management, and building dynamic web applications.
 
